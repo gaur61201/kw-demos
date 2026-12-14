@@ -108,7 +108,7 @@ body.md{font-family:'Manrope',system-ui,sans-serif;color:var(--ink);background:v
 .qb-txt blockquote{font-family:'Fraunces',serif;font-style:italic;font-size:clamp(28px,3vw,40px);line-height:1.2;margin:18px 0 12px}
 .who{color:var(--aqua);font-weight:600}
 .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:36px;padding-top:30px;border-top:1px solid rgba(255,255,255,.15)}
-.nums b{display:block;font-family:'Fraunces',serif;font-size:52px;line-height:1;color:var(--mustard)}.nums span{font-size:14px;opacity:.8}
+.nums b{display:block;font-family:'Fraunces',serif;font-size:52px;line-height:1;color:var(--mustard)}.nums div>span{font-size:14px;opacity:.8}
 [dir=rtl] .nums b{font-family:'Tajawal',sans-serif}
 /* reviews */
 .reviews{padding:0 0 120px}
