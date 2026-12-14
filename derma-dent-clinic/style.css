@@ -101,7 +101,7 @@ body.dd{font-family:'Outfit',system-ui,sans-serif;color:var(--slate);background:
 .nums{display:grid;grid-template-columns:repeat(3,1fr);border-radius:34px;overflow:hidden;background:linear-gradient(120deg,#0f8f9a,var(--aqua) 30%,#6b8cff 65%,var(--lilac));color:#fff;box-shadow:0 40px 70px -40px rgba(20,184,196,.9)}
 .num{padding:46px 30px;text-align:center;border-inline-start:1px solid rgba(255,255,255,.2)}.num:first-child{border:0}
 .num b{display:block;font-size:clamp(48px,5vw,72px);line-height:1;font-weight:700;margin-bottom:8px}
-.num span{opacity:.9}
+.num>span{opacity:.9}
 /* rooms */
 .rooms{padding:0 0 120px}
 .r-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-auto-rows:460px;gap:20px}
