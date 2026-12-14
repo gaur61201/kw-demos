@@ -1,4 +1,4 @@
-*,*::before,*::after{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}body{margin:0;-webkit-font-smoothing:antialiased;overflow-x:hidden}img{max-width:100%;display:block}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}h1,h2,h3,h4,p{margin:0}ul{margin:0;padding:0;list-style:none}
+*,*::before,*::after{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}body{margin:0;-webkit-font-smoothing:antialiased;overflow-x:hidden}img{max-width:100%;display:block}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}h1,h2,h3,h4,p,figure,blockquote{margin:0}ul,ol{margin:0;padding:0;list-style:none}
 .ic{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}.wa-ic{width:22px;height:22px;flex:none}
 .wrap{width:min(1180px,100% - 48px);margin-inline:auto}
 .js .rv{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform 1s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
@@ -104,9 +104,8 @@ body.dd{font-family:'Outfit',system-ui,sans-serif;color:var(--slate);background:
 .num span{opacity:.9}
 /* rooms */
 .rooms{padding:0 0 120px}
-.r-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:20px}
-.r-grid figure{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:3/4}
-.r-grid figure:first-child{aspect-ratio:auto}
+.r-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-auto-rows:460px;gap:20px}
+.r-grid figure{position:relative;border-radius:28px;overflow:hidden}
 .r-grid img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
 .r-grid figure:hover img{transform:scale(1.07)}
 .r-grid figcaption{position:absolute;inset-inline-start:16px;bottom:16px;background:rgba(255,255,255,.9);padding:8px 16px;border-radius:999px;font-weight:600;font-size:14px}
@@ -151,7 +150,7 @@ body.dd{font-family:'Outfit',system-ui,sans-serif;color:var(--slate);background:
 .pillars,.flow,.nums,.team-grid,.rev-grid,.visit-in{grid-template-columns:1fr}
 .flow-line{display:none}.fstep{margin-top:40px}
 .num{border:0;border-top:1px solid rgba(255,255,255,.2);padding:34px 20px}
-.r-grid{grid-template-columns:1fr 1fr}.r-grid figure:first-child{grid-column:1/-1;aspect-ratio:16/10}
+.r-grid{grid-template-columns:1fr 1fr;grid-auto-rows:240px}.r-grid figure:first-child{grid-column:1/-1}
 .care,.team,.reviews{padding:90px 0}.visit{padding-bottom:90px}
 .visit-card{padding:36px 26px}.visit-map{min-height:320px}
 }
