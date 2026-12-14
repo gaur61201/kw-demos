@@ -10,7 +10,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230e1f4d'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='%23ffffff'%3EPM%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 <script>document.documentElement.classList.replace('nojs','js')</script>
 </head>
 <body class="pm">
@@ -114,6 +114,6 @@ units.forEach(x=>{x.addEventListener('mouseenter',()=>pick(x.dataset.u));x.addEv
 if(W.matchMedia('(min-width:861px)').matches){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)pick(e.target.dataset.u)}),{rootMargin:'-45% 0px -45% 0px'});units.forEach(u=>io.observe(u))}
 const tr=d.querySelector('.track'),bar=tr.querySelector('.bar span');d.addEventListener('tick',e=>{const r=tr.getBoundingClientRect();const p=Math.max(0,Math.min(1,(e.detail.h*.8-r.top)/(r.height+e.detail.h*.2)));bar.style.transform='scaleX('+p.toFixed(3)+')'});
 };</script>
-<script src="script.js?v=6" defer></script>
+<script src="script.js?v=7" defer></script>
 </body>
 </html>
