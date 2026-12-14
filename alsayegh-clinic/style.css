@@ -142,4 +142,6 @@ body.sy{font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--ink);ba
 .visit-in{gap:0}.visit-card{padding:36px 26px}.visit-map{min-height:320px}.care{padding:90px 0}.lounge,.find,.reviews,.visit{padding-bottom:90px}
 }
 @media(max-width:560px){.wrap{width:calc(100% - 36px)}.hero h1{font-size:46px}.lead{font-size:17px}.stat-row b{font-size:32px}.bn{font-size:18px}.bn small{font-size:10px}.circle-ph{width:300px;height:300px;margin-inline-end:-150px}.hero-art{height:380px}}
+
+.lg-in.solo{grid-template-columns:1fr;max-width:820px;margin:0 auto;text-align:center}.lg-in.solo .stat-row{justify-content:center}.find-grid{grid-template-columns:1.3fr 1fr;grid-template-rows:auto}.fg-a{grid-row:auto;height:420px}.marks{align-content:center}@media(max-width:860px){.find-grid{grid-template-columns:1fr}.fg-a{height:300px}}
 .nav-open .hdr{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}

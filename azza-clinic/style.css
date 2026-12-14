@@ -63,7 +63,7 @@ body.az{font-family:'Jost',system-ui,sans-serif;color:var(--ink);background:var(
 .hero-cta{display:flex;flex-wrap:wrap;gap:12px}
 .hero-art{position:relative;height:600px}
 .eiffel{position:absolute;inset-inline-start:-6%;bottom:0;height:88%;width:auto;z-index:0}
-.eiffel path{stroke:var(--red);stroke-width:2;stroke-dasharray:1;stroke-dashoffset:1;opacity:.55}
+.eiffel path{stroke:var(--red);stroke-width:2.4;stroke-dasharray:1;stroke-dashoffset:1;opacity:.8}
 .rv.in .eiffel path,.no-js .eiffel path{animation:draw 2.6s cubic-bezier(.6,.1,.2,1) forwards}
 .eiffel path:nth-child(2){animation-delay:.25s!important}.eiffel path:nth-child(3){animation-delay:.5s!important}.eiffel path:nth-child(4){animation-delay:.7s!important}.eiffel path:nth-child(5){animation-delay:.95s!important}.eiffel path:nth-child(6){animation-delay:1.15s!important}.eiffel path:nth-child(7){animation-delay:1.5s!important}
 @keyframes draw{to{stroke-dashoffset:0}}
@@ -156,4 +156,6 @@ body.az{font-family:'Jost',system-ui,sans-serif;color:var(--ink);background:var(
 @media(max-width:560px){.wrap{width:calc(100% - 36px)}.az h1{font-size:54px}.lead{font-size:17px}
 .hero-art{height:400px}.arch{width:80%}.doc-ring{width:160px;height:160px;bottom:10%}.note{inset-inline-end:0;padding:10px 14px}.note b{font-size:32px}
 .trow{grid-template-columns:44px 1fr 44px}.tt p{font-size:15px}.az h3{font-size:24px}.bn{font-size:20px}.mono{width:40px;height:40px;font-size:24px}}
+
+.doc-ph{padding-bottom:0}
 .nav-open .hdr{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
