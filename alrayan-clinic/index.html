@@ -10,7 +10,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231f3fbf'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='%23ffffff'%3ER%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=5">
 <script>document.documentElement.classList.replace('nojs','js')</script>
 </head>
 <body class="ar-c">
@@ -112,6 +112,6 @@ const place=()=>{const t=d.querySelector('.tab.on');ink.style.width=t.offsetWidt
 tabs.forEach((t,i)=>t.addEventListener('click',()=>{tabs.forEach(x=>x.classList.remove('on'));pans.forEach(x=>x.classList.remove('on'));t.classList.add('on');pans[i].classList.add('on');place()}));
 W.addEventListener('resize',place);d.addEventListener('langchange',()=>setTimeout(place,50));W.addEventListener('load',place);setTimeout(place,300);
 };</script>
-<script src="script.js?v=3" defer></script>
+<script src="script.js?v=5" defer></script>
 </body>
 </html>

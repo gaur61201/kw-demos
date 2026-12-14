@@ -10,7 +10,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f8f8c'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='%23ffffff'%3E4R%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700&family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=5">
 <script>document.documentElement.classList.replace('nojs','js')</script>
 </head>
 <body class="rh">
@@ -121,6 +121,6 @@ const sw=[...d.querySelectorAll('.swap b')];let i=0;if(!RM)setInterval(()=>{sw[i
 const st=d.querySelector('.steps');d.addEventListener('tick',e=>{const r=st.getBoundingClientRect(),h=e.detail.h;const p=Math.max(0,Math.min(1,(h*.75-r.top)/(r.height)));st.style.setProperty('--p',p.toFixed(3));st.querySelectorAll('.step').forEach((s,k)=>s.classList.toggle('lit',p>k/4+.05))});
 const sl=[...d.querySelectorAll('.slide')],dt=[...d.querySelectorAll('.dots button')];let j=0;const go=n=>{sl[j].classList.remove('on');dt[j].classList.remove('on');j=n;sl[j].classList.add('on');dt[j].classList.add('on')};dt.forEach((b,n)=>b.addEventListener('click',()=>go(n)));if(!RM)setInterval(()=>go((j+1)%sl.length),6000);
 };</script>
-<script src="script.js?v=3" defer></script>
+<script src="script.js?v=5" defer></script>
 </body>
 </html>
