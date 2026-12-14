@@ -141,7 +141,7 @@ body.as{font-family:'DM Sans',system-ui,sans-serif;color:var(--ink);background:#
 .hero{padding-top:115px}.hero-in{grid-template-columns:1fr;gap:30px;padding-bottom:60px}
 .hero-art{height:440px}.hero-ph{width:82%}
 .floors{padding:90px 0}.fl-in{grid-template-columns:1fr;gap:20px}.fl-panels{min-height:0;display:grid}.panel{position:relative;grid-area:1/1}
-.mosaic{grid-template-columns:1fr 1fr;grid-template-rows:auto}.mosaic figure{height:240px}.m1{grid-column:1/-1;grid-row:auto}.m2{grid-row:auto}
+.mosaic{grid-template-columns:1fr 1fr;grid-template-rows:auto}.mosaic figure{height:240px}.mosaic .m4{grid-column:1/-1}.m1{grid-column:1/-1;grid-row:auto}.m2{grid-row:auto}
 .rv-wrap,.visit-in{grid-template-columns:1fr}.rv-big{padding:38px 28px}.rv-side{padding:30px 26px}
 .visit-card{padding:34px 26px}.visit-map{min-height:320px}.inside,.reviews,.visit{padding-bottom:90px}
 }
