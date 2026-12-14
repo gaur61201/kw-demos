@@ -151,6 +151,6 @@ h2{font-size:clamp(34px,4.6vw,58px)}h3{font-size:22px;line-height:1.2}
 .visit-card .btn-ghost{color:var(--ink)}
 .ft-note{opacity:.85}
 @media(max-width:1000px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:860px){.hero{padding:120px 0 80px;min-height:0}.hero-in{grid-template-columns:1fr;gap:40px}.why-in{grid-template-columns:1fr;gap:40px}.care,.why,.reviews{padding:80px 0}.c1{inset-inline-start:-6px}.c2{inset-inline-end:-4px}}
+@media(max-width:860px){.hero{padding:120px 0 80px;min-height:0}.hero-in{grid-template-columns:1fr;gap:40px}.why-in{grid-template-columns:1fr;gap:40px}.care,.why,.reviews{padding:80px 0}.c1{inset-inline-start:-6px}.c2{inset-inline-end:auto;inset-inline-start:12px}}
 @media(max-width:560px){.svc-grid{grid-template-columns:1fr}.op h1{font-size:50px}.lead{font-size:17px}.mq-track{font-size:20px}.chip{padding:9px 13px}.chip b{font-size:22px}.chip span{font-size:13px}.hero-art{padding:34px 0}}
 .nav-open .hdr{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}

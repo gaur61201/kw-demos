@@ -141,5 +141,5 @@ h2{font-size:clamp(34px,4.6vw,58px)}h3{font-size:22px;line-height:1.2}
 .reviews .sec-head em{font-style:normal}
 .visit-in{border-radius:34px}
 @media(max-width:860px){.hero{padding:120px 0 70px}.hero-in,.doc-in{grid-template-columns:1fr;gap:50px}.doctor,.teeth,.reviews{padding:80px 0}.window{width:90%;margin-inline:auto}.doc-ph{max-width:420px;margin-inline:auto}.pane{padding:36px 26px}}
-@media(max-width:560px){.lv h1{font-size:48px}[dir=rtl] .lv h1{font-size:38px}.lead{font-size:17px}.doc-card{padding:8px 16px 8px 8px}.doc-card img{width:52px;height:52px}.doc-card b{font-size:14px}.pn{font-size:60px}.pane p{font-size:17px}.squig{width:100px}}
+@media(max-width:560px){.tabs{flex-wrap:wrap;justify-content:center;overflow:visible}.tab-ink{display:none}.tab{padding:10px 16px;font-size:14px;transition:color .3s,background .3s}.tab.on{background:var(--blue)}.lv h1{font-size:48px}[dir=rtl] .lv h1{font-size:38px}.lead{font-size:17px}.doc-card{padding:8px 16px 8px 8px}.doc-card img{width:52px;height:52px}.doc-card b{font-size:14px}.pn{font-size:60px}.pane p{font-size:17px}.squig{width:100px}}
 .nav-open .hdr{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
