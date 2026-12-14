@@ -4,6 +4,7 @@
 .js .rv{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform 1s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
 .js .rv.rv-l{transform:translateX(-40px)}.js .rv.rv-r{transform:translateX(40px)}.js .rv.rv-s{transform:scale(.92)}
 .js .rv.in{opacity:1;transform:none}
+.js .rv.in[data-tilt]{transition:transform .35s ease-out,opacity .9s,box-shadow .4s,border-color .4s}
 .progress{position:fixed;inset:0 0 auto 0;height:3px;transform-origin:0 50%;transform:scaleX(0);z-index:200}
 [dir=rtl] .progress{transform-origin:100% 50%}
 .wa-float{position:fixed;inset-inline-end:20px;bottom:20px;z-index:150;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;color:#fff;background:#25d366;box-shadow:0 12px 30px -8px rgba(37,211,102,.7);transition:transform .3s}

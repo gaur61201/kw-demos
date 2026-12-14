@@ -10,7 +10,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2314b8c4'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='%23ffffff'%3EDD%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 <script>document.documentElement.classList.replace('nojs','js')</script>
 </head>
 <body class="dd">
@@ -119,6 +119,6 @@ const h=sp.querySelector('.handle');h.addEventListener('keydown',e=>{const c=par
 if(!RM){const io=new IntersectionObserver(es=>{if(!es[0].isIntersecting)return;io.disconnect();const t0=performance.now();const run=t=>{if(touched)return;const k=(t-t0)/2600;if(k>1){sp.style.setProperty('--pos','50%');return}sp.style.setProperty('--pos',(50+Math.sin(k*Math.PI*2)*24).toFixed(2)+'%');requestAnimationFrame(run)};setTimeout(()=>requestAnimationFrame(run),700)},{threshold:.5});io.observe(sp)}
 const fl=d.querySelector('.flow'),path=fl.querySelector('path');d.addEventListener('tick',e=>{const r=fl.getBoundingClientRect();const p=Math.max(0,Math.min(1,(e.detail.h*.85-r.top)/(r.height+e.detail.h*.3)));path.style.strokeDashoffset=(1-p).toFixed(3)});
 };</script>
-<script src="script.js" defer></script>
+<script src="script.js?v=2" defer></script>
 </body>
 </html>
