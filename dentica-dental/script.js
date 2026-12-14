@@ -19,6 +19,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 d.querySelectorAll('.rv').forEach(el=>io.observe(el));
 const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);const el=e.target,to=parseFloat(el.dataset.count),dec=+(el.dataset.dec||0),t0=performance.now(),dur=1700;if(RM){el.textContent=to.toFixed(dec);return}const st=t=>{const p=Math.min(1,(t-t0)/dur),v=to*(1-Math.pow(1-p,4));el.textContent=v.toFixed(dec);if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)}),{threshold:.4});
 d.querySelectorAll('[data-count]').forEach(el=>co.observe(el));
+if(/[?&]preview(=|&|$)/.test(location.search)){d.querySelectorAll('.rv').forEach(e=>e.classList.add('in'));d.querySelectorAll('[data-count]').forEach(e=>{co.unobserve(e);e.textContent=parseFloat(e.dataset.count).toFixed(+(e.dataset.dec||0))})}
 const hdr=d.querySelector('.hdr'),bar=d.querySelector('.progress'),pars=[...d.querySelectorAll('[data-par]')];
 let tk=false;
 function onScroll(){const y=W.scrollY,h=W.innerHeight;if(hdr)hdr.classList.toggle('scrolled',y>30);
