@@ -83,8 +83,8 @@ h2{font-size:clamp(34px,4.6vw,58px)}h3{font-size:22px;line-height:1.2}
 --btn:linear-gradient(135deg,#8c1d3f,#c2315f);--btn-ink:#fff;--btn-glow:rgba(194,49,95,.45);--hdr-bg:rgba(255,244,243,.9);--menu-bg:#3a0f1f;--menu-ink:#fff;--today:#e6b84f;--today-ink:#3a0f1f;--ft-bg:#3a0f1f;--ft-ink:#e7c3cb;--rad:32px}
 .progress{background:linear-gradient(90deg,#8c1d3f,#ff6f91,#e6b84f)}
 .mg-mark{position:relative;width:46px;height:46px;border-radius:50%;background:radial-gradient(circle,#fff 30%,#ffe7ea);border:2px solid var(--gold);display:block}
-.mg-mark i{position:absolute;top:11px;width:13px;height:22px;background:var(--bur);border-radius:80% 20% 70% 30%;transform-origin:100% 60%;left:9px;animation:flap 1.8s ease-in-out infinite}
-.mg-mark i+i{left:auto;right:9px;border-radius:20% 80% 30% 70%;transform-origin:0 60%;animation-name:flap2}
+.mg-mark i{position:absolute;top:11px;width:12px;height:22px;background:var(--bur);border-radius:80% 20% 70% 30%;transform-origin:100% 60%;left:10px;animation:flap 1.8s ease-in-out infinite}
+.mg-mark i+i{left:auto;right:10px;border-radius:20% 80% 30% 70%;transform-origin:0 60%;animation-name:flap2}
 @keyframes flap{50%{transform:scaleX(.55)}}@keyframes flap2{50%{transform:scaleX(.55)}}
 .hero{position:relative;padding:150px 0 100px;overflow:hidden;background:radial-gradient(circle at 15% 20%,#ffd6dc,transparent 45%),radial-gradient(circle at 85% 80%,#ffe9bf,transparent 45%),var(--bg)}
 .petals span{position:absolute;top:-40px;width:18px;height:18px;border-radius:80% 0 80% 0;background:var(--pink);opacity:.5;animation:fall 14s linear infinite}
