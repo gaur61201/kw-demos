@@ -132,6 +132,6 @@ h2{font-size:clamp(34px,4.6vw,58px)}h3{font-size:22px;line-height:1.2}
 .slide figcaption{margin-top:18px;color:var(--cy);font-weight:700}
 .reviews .g-link{color:#fff}
 @media(max-width:1000px){.mgrid{grid-template-columns:1fr 1fr}}
-@media(max-width:860px){.hero{padding:120px 0 80px}.hero-in,.feel-in{grid-template-columns:1fr;gap:44px}.hero-ph{max-width:420px;margin:0 auto}.care,.feel,.reviews{padding:80px 0}}
+@media(max-width:860px){.hero{padding:120px 0 80px}.hero-in,.feel-in{grid-template-columns:1fr;gap:44px}.hero-ph{max-width:420px;margin:0 auto;width:100%}.care,.feel,.reviews{padding:80px 0}}
 @media(max-width:560px){.mgrid{grid-template-columns:1fr}.mi h1{font-size:44px}}
 .nav-open .hdr{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
