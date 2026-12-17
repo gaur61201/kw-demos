@@ -10,7 +10,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232b2347'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='%23ffc53d'%3EE%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Manrope:wght@400;500;700;800&family=Reem+Kufi:wght@500;700&family=Almarai:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
 <script>document.documentElement.classList.replace('nojs','js')</script>
 </head>
 <body class="em">
@@ -92,6 +92,6 @@ const c=d.getElementById('cmp');if(c){let drag=false;const set=x=>{const r=c.get
 c.addEventListener('pointerdown',e=>{drag=true;c.setPointerCapture(e.pointerId);set(e.clientX)});c.addEventListener('pointermove',e=>{if(drag)set(e.clientX)});c.addEventListener('pointerup',()=>drag=false);c.addEventListener('pointercancel',()=>drag=false);
 if(!RM){const io=new IntersectionObserver(es=>{if(es[0].isIntersecting){io.disconnect();let t0=performance.now();const an=t=>{const k=Math.min(1,(t-t0)/1800);const p=50+Math.sin(k*Math.PI*2)*28*(1-k);c.style.setProperty('--p',p+'%');if(k<1&&!drag)requestAnimationFrame(an)};requestAnimationFrame(an)}},{threshold:.5});io.observe(c)}}
 };</script>
-<script src="script.js?v=7" defer></script>
+<script src="script.js?v=8" defer></script>
 </body>
 </html>

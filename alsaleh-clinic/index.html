@@ -10,7 +10,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231446d8'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='%23ffffff'%3ES%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&family=Noto+Kufi+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
 <script>document.documentElement.classList.replace('nojs','js')</script>
 </head>
 <body class="as">
@@ -74,6 +74,6 @@ dt.forEach((b,k)=>b.addEventListener('click',()=>{go(k);clearInterval(tm)}));
 if(!RM&&sl.length>1)tm=setInterval(()=>go((ci+1)%sl.length),6500);
 const fl=[...d.querySelectorAll('.fl')],dp=[...d.querySelectorAll('.dp')];
 fl.forEach(b=>b.addEventListener('click',()=>{fl.forEach(x=>x.classList.toggle('on',x===b));const f=b.dataset.f;dp.forEach(p=>p.classList.toggle('off',f!=='all'&&p.dataset.g!==f))}));};</script>
-<script src="script.js?v=7" defer></script>
+<script src="script.js?v=8" defer></script>
 </body>
 </html>
