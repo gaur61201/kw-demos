@@ -92,7 +92,8 @@ h2{font-size:clamp(34px,4.6vw,58px)}h3{font-size:22px;line-height:1.2}
 --btn:#4a2413;--btn-ink:#ffe3b0;--btn-glow:rgba(74,36,19,.55);--hdr-bg:rgba(255,246,234,.94);--menu-bg:#e8640f;--menu-ink:#fff;--today:#ffdf9e;--today-ink:#3a1a0d;--ft-bg:#3a1a0d;--ft-ink:#f0cfae;--rad:26px}
 [dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3{font-weight:700}
 .progress{background:linear-gradient(90deg,#d9560b,#ffb52e)}
-.ms-mark{width:36px;height:48px;color:var(--acc)}
+.ms-mark{width:36px;height:48px;color:#3a1a0d}.scrolled .ms-mark{color:var(--acc)}.nav-open .ms-mark{color:#fff}
+.hdr:not(.scrolled) .lang{border-color:rgba(58,26,13,.55)}.hdr:not(.scrolled) .bn small{opacity:.95}.nav-open .hdr .lang{border-color:#fff}
 .hero{position:relative;overflow:hidden;padding:150px 0 110px;background:radial-gradient(120% 90% at 78% 108%,#ffe08a 0,#ffb52e 26%,#fb8a1e 52%,#f0650f 78%,#dd4e12 100%)}
 .rays{position:absolute;inset-inline-end:-10%;bottom:-70%;width:1300px;height:1300px;border-radius:50%;background:repeating-conic-gradient(from 0deg,rgba(255,255,255,.13) 0 6deg,transparent 6deg 15deg);-webkit-mask:radial-gradient(circle,#000 20%,transparent 68%);mask:radial-gradient(circle,#000 20%,transparent 68%);animation:spin 120s linear infinite}
 @keyframes spin{to{transform:rotate(1turn)}}
@@ -127,5 +128,5 @@ h2{font-size:clamp(34px,4.6vw,58px)}h3{font-size:22px;line-height:1.2}
 .ask-copy img{border-radius:22px;width:100%}
 .ask .pk{border:0}.ask .btn-main{--btn:#e8640f;--btn-ink:#fff;--btn-glow:rgba(232,100,15,.6)}
 .reviews{padding:110px 0 30px}.carousel{min-height:200px}
-@media(max-width:860px){.hero{padding:118px 0 80px}.hero-in,.ask-in,.vs,.steps{grid-template-columns:1fr}.hero-in{gap:46px}.hero-ph{justify-self:center;max-width:320px}.how,.ask{padding:80px 0}.reviews{padding-top:80px}.ask-in{gap:36px}.hero .lang,.hdr:not(.scrolled) .lang,.hdr:not(.scrolled) .menu-btn{border-color:rgba(58,26,13,.5)}}
+@media(max-width:860px){.hero{padding:118px 0 80px}.hero-in,.ask-in,.vs,.steps{grid-template-columns:1fr}.hero-in{gap:46px}.hero-ph{justify-self:center;max-width:320px}.how,.ask{padding:80px 0}.reviews{padding-top:80px}.ask-in{gap:36px}.hdr:not(.scrolled) .menu-btn{border-color:rgba(58,26,13,.5)}}
 .nav-open .hdr{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}

@@ -102,7 +102,7 @@ body{font-size:16.5px}.progress{background:var(--or)}
 .ws h1{font-size:clamp(38px,4.9vw,68px);line-height:1.22;letter-spacing:-.03em;margin-bottom:26px}
 [dir=rtl] .ws h1{line-height:1.6;letter-spacing:0}
 .blob{position:relative;display:inline-block;color:#fff;padding:0 .32em;isolation:isolate}
-.blob::before{content:"";position:absolute;z-index:-1;inset-inline:0;top:50%;aspect-ratio:1;border-radius:50%;background:var(--or);transform:translateY(-50%)}
+.blob::before{content:"";position:absolute;z-index:-1;inset:.02em 0 -.04em;border-radius:99px;background:var(--or)}
 .or{color:var(--or)}
 .hero .lead{font-size:18px;color:var(--mut);max-width:520px;margin-bottom:32px}.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
 .house{position:relative;padding-top:0;max-width:500px;justify-self:end;width:100%}
