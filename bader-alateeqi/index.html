@@ -10,7 +10,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231236a8'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='%23ffffff'%3EBA%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 <script>document.documentElement.classList.replace('nojs','js')</script>
 </head>
 <body class="ba">
@@ -66,6 +66,6 @@ s.addEventListener('pointerdown',e=>{auto=false;drag=true;s.setPointerCapture(e.
 g.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){auto=false;set(p+(e.key==='ArrowRight'?4:-4));e.preventDefault()}});
 set(46);if(auto){const t0=performance.now();const an=t=>{if(!auto)return;const k=(t-t0)/1000;if(k<9){set(46+Math.sin(k*1.1)*26*Math.max(0,1-k/9));requestAnimationFrame(an)}};requestAnimationFrame(an)}
 const F=[...d.querySelectorAll('.flt button')],K=[...d.querySelectorAll('.wk')],G=d.querySelector('.wks');F.forEach(b=>b.addEventListener('click',()=>{F.forEach(x=>x.classList.toggle('on',x===b));G.classList.toggle('one',b.dataset.f!=='all');K.forEach(c=>{const v=b.dataset.f==='all'||c.dataset.kind===b.dataset.f;c.hidden=!v;if(v)c.classList.add('in')})}));};</script>
-<script src="script.js?v=3" defer></script>
+<script src="script.js?v=4" defer></script>
 </body>
 </html>

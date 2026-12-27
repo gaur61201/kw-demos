@@ -10,7 +10,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234a2413'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='%23ffc65c'%3EM%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600;700;800&family=El+Messiri:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 <script>document.documentElement.classList.replace('nojs','js')</script>
 </head>
 <body class="ms">
@@ -74,6 +74,6 @@ dt.forEach((b,k)=>b.addEventListener('click',()=>{go(k);clearInterval(tm)}));
 if(!RM&&sl.length>1)tm=setInterval(()=>go((ci+1)%sl.length),6500);const rows=[...d.querySelectorAll('[data-pk]')],pv=d.querySelector('[data-pkprev]'),pg=d.querySelector('[data-pkgo]'),pc=JSON.parse(d.getElementById('i18n').textContent);
 W.waExtra=l=>{const t=rows.map(r=>{const o=r.querySelector('.pk-o.on');return r.querySelector('.pk-l').textContent.trim()+': '+(o?o.textContent.trim():'')});pv.innerHTML=t.join('<br>');pg.href='https://wa.me/'+pc.wa+'?text='+encodeURIComponent(pc.msg[l]+'\n'+t.join('\n'));return ''};
 rows.forEach(r=>r.querySelectorAll('.pk-o').forEach(b=>{b.setAttribute('aria-pressed',b.classList.contains('on'));b.addEventListener('click',()=>{r.querySelectorAll('.pk-o').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});W.refreshWa()})}));};</script>
-<script src="script.js?v=3" defer></script>
+<script src="script.js?v=4" defer></script>
 </body>
 </html>

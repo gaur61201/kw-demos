@@ -129,6 +129,7 @@ body{font-size:16px}.progress{background:#f6b526}
 .own-r{display:grid;gap:14px}.own-r li{display:flex;gap:20px;align-items:center;background:#fff;border-radius:18px;padding:22px 26px;border-inline-start:6px solid #f6b526;box-shadow:0 20px 40px -32px rgba(8,48,92,.6)}
 .own-r .ic{width:34px;height:34px;color:var(--acc)}.own-r h3{font-size:19px}.own-r p{color:var(--mut);font-size:15.5px}
 .visit{padding-top:90px}
+@media(max-width:1380px){.hero-mk{height:310px;top:20px}}
 @media(max-width:1100px){.hero-mk{display:none}}
 @media(max-width:860px){.hero{padding:120px 0 200px}.sky{height:180px}.mad{padding:26px 22px}.door-row{flex-direction:column;height:auto}.door,.door.on{flex:none;border-radius:18px;height:86px;transition:height .6s cubic-bezier(.3,.8,.2,1)}.door.on{height:230px}.leaf{flex-direction:row;gap:14px}.lf-ic .ic{width:30px;height:30px}.leaf b{font-size:20px}.room{padding:24px 26px}.doors{padding:80px 0}.own{padding-top:80px}.own-in{grid-template-columns:1fr;gap:34px}}
 .nav-open .hdr{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
