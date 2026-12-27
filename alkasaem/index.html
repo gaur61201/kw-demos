@@ -10,7 +10,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2314110c'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='%23ffb51f'%3EKH%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Work+Sans:wght@400;500;600;700&family=Changa:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 <script>document.documentElement.classList.replace('nojs','js')</script>
 </head>
 <body class="kh">
@@ -66,6 +66,6 @@
 const go=n=>{if(n===cur)return;cur=n;st.forEach((s,k)=>{s.classList.toggle('on',k===n);s.classList.toggle('past',k<n)});for(let i=0;i<5;i++)hs.classList.toggle('s'+i,i<=n)};
 st.forEach((s,k)=>s.firstElementChild.addEventListener('click',()=>{lock=Date.now()+2500;go(k)}));go(0);
 const sec=d.querySelector('.stp');if(/preview/.test(location.search))go(4);else d.addEventListener('tick',e=>{if(Date.now()<lock)return;const r=sec.getBoundingClientRect(),h=e.detail.h,p=(h*.62-r.top)/(r.height*.85);go(Math.max(0,Math.min(4,Math.floor(p*5))))});};</script>
-<script src="script.js?v=2" defer></script>
+<script src="script.js?v=3" defer></script>
 </body>
 </html>

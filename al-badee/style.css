@@ -86,6 +86,8 @@ h2{font-size:clamp(34px,4.6vw,58px)}h3{font-size:22px;line-height:1.2}
 .pk-o:focus-visible,.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--acc2);outline-offset:3px}
 .pk-prev{margin:26px 0 20px;padding:18px 20px;border-radius:16px;background:var(--bg);border:1px dashed var(--line)}
 .pk-pl{font-size:13px;font-weight:700;color:var(--mut)}.pk-prev p{margin-top:6px;font-size:15.5px;line-height:1.75}
+.hours b{white-space:nowrap}
+@media(max-width:860px){.hdr-act{margin-inline-start:auto;flex:none}.brand{min-width:0}}
 @media(max-width:560px){.pk{padding:26px 20px}.pk-o{padding:10px 14px;font-size:14px}}
 :root{--bg:#f3f9ff;--ink:#08305c;--mut:#4a6d92;--card:#fff;--line:rgba(11,68,128,.16);--acc:#0b5fb0;--acc2:#f6b526;
 --hf:'Alexandria',sans-serif;--bf:'Alexandria',sans-serif;--hf-ar:'Alexandria',sans-serif;--bf-ar:'Alexandria',sans-serif;--hw:700;--br:12px;
@@ -102,6 +104,7 @@ body{font-size:16px}.progress{background:#f6b526}
 .hero-mk{position:absolute;inset-inline-end:0;top:30px;height:366px;width:auto;filter:drop-shadow(0 30px 30px rgba(8,48,92,.25))}
 .mad{position:relative;background:#fff;border-radius:24px;padding:38px 40px;box-shadow:0 40px 80px -40px rgba(8,48,92,.6);max-width:900px}
 .mad-s{font-size:clamp(21px,2.5vw,31px);font-weight:500;line-height:2.15;margin-bottom:24px}
+.nb{white-space:nowrap}
 .sl{display:inline-block;position:relative}
 .sl select{font:700 1em var(--bf);color:#08305c;background:#ffe9ac;border:0;border-bottom:4px solid #f6b526;border-radius:10px 10px 0 0;padding:4px 40px 4px 14px;appearance:none;-webkit-appearance:none;cursor:pointer;line-height:1.5;max-width:100%}
 [dir=rtl] .sl select{padding:4px 14px 4px 40px}
