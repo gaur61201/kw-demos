@@ -99,7 +99,7 @@ body{font-size:16px}.progress{background:#f6b526}
 .bd h1{font-size:clamp(38px,5vw,70px);line-height:1.12;max-width:15ch;letter-spacing:-.035em;margin-bottom:16px;text-wrap:balance}
 [dir=rtl] .bd h1{max-width:20ch;line-height:1.4;letter-spacing:0}
 .hero .lead{font-size:19px;margin-bottom:28px}
-.hero-mk{position:absolute;inset-inline-end:0;top:-22px;height:470px;width:auto;filter:drop-shadow(0 30px 30px rgba(8,48,92,.25))}
+.hero-mk{position:absolute;inset-inline-end:0;top:30px;height:366px;width:auto;filter:drop-shadow(0 30px 30px rgba(8,48,92,.25))}
 .mad{position:relative;background:#fff;border-radius:24px;padding:38px 40px;box-shadow:0 40px 80px -40px rgba(8,48,92,.6);max-width:900px}
 .mad-s{font-size:clamp(21px,2.5vw,31px);font-weight:500;line-height:2.15;margin-bottom:24px}
 .sl{display:inline-block;position:relative}
