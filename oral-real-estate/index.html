@@ -10,7 +10,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2300667f'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='%23ffc94d'%3EO%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&family=Markazi+Text:wght@500;600;700&family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=dbfe55">
 <script>document.documentElement.classList.replace('nojs','js')</script>
 </head>
 <body class="or">
@@ -52,6 +52,6 @@ let di=0,hi=2,L='en';const f=(x,o)=>x.toLocaleDateString(L==='ar'?'ar-KW-u-nu-la
 const dr=()=>{row.innerHTML='';ds.forEach((x,i)=>{const b=d.createElement('button');b.type='button';b.className=i===di?'on':'';b.innerHTML='<small>'+f(x,{weekday:'short'})+'</small><b>'+x.getDate()+'</b><small>'+f(x,{month:'short'})+'</small>';b.onclick=()=>{di=i;dr()};row.appendChild(b)});
 hs.forEach((b,i)=>b.classList.toggle('on',i===hi));const z=bs.find(b=>b.classList.contains('on')).textContent.trim(),t=f(ds[di],{weekday:'long',day:'numeric',month:'long'})+' · '+hs[hi].dataset.h+' · '+z;tk.textContent=t;bk.href='https://wa.me/'+c.wa+'?text='+encodeURIComponent((L==='ar'?'السلام عليكم Oral Real Estate، أبي أحجز معاينة: ':"Hello Oral Real Estate, I'd like to book a viewing: ")+t)};
 hs.forEach((b,i)=>b.onclick=()=>{hi=i;dr()});bs.forEach(b=>b.onclick=()=>{bs.forEach(x=>x.classList.toggle('on',x===b));dr()});W.waExtra=l=>{L=l;dr();return ''};};</script>
-<script src="script.js?v=4" defer></script>
+<script src="script.js?v=dbfe55" defer></script>
 </body>
 </html>

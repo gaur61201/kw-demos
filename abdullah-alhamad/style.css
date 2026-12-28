@@ -90,7 +90,7 @@ h2{font-size:clamp(34px,4.6vw,58px)}h3{font-size:22px;line-height:1.2}
 @media(max-width:860px){.hdr-act{margin-inline-start:auto;flex:none}.brand{min-width:0}}
 @media(max-width:560px){.pk{padding:26px 20px}.pk-o{padding:10px 14px;font-size:14px}}
 :root{--bg:#fdfdf8;--ink:#073822;--mut:#4f6d5e;--card:#fff;--line:rgba(7,56,34,.16);--acc:#0a8f4e;--acc2:#ffbf1f;
---hf:'DM Serif Display',serif;--bf:'DM Sans',sans-serif;--hf-ar:'Reem Kufi',sans-serif;--bf-ar:'Noto Sans Arabic',sans-serif;--hw:400;--br:60px;
+--hf:'DM Serif Display',serif;--bf:'DM Sans',sans-serif;--hf-ar:'El Messiri',sans-serif;--bf-ar:'Noto Sans Arabic',sans-serif;--hw:400;--br:60px;
 --btn:#0a8f4e;--btn-ink:#fff;--btn-glow:rgba(10,143,78,.55);--hdr-bg:rgba(253,253,248,.95);--menu-bg:#0a8f4e;--menu-ink:#fff;--today:#ffe49a;--today-ink:#073822;--ft-bg:#073822;--ft-ink:#a9d6bf;--rad:34px}
 [dir=rtl] .hm h1,[dir=rtl] .hm h2,[dir=rtl] .hm h3{font-weight:700}
 .eyebrow{display:none}.progress{background:#ffbf1f}
